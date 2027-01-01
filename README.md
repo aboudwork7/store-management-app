@@ -2,6 +2,10 @@
 
 A Flutter mobile application for managing products, customers, shopping carts, invoices, favorites, and tasks. The application integrates the DummyJSON REST API with account-scoped local storage and provides an Arabic and English interface.
 
+## Download
+
+[Download Android APK — v1.0.0](https://github.com/aboudwork7/store-management-app/releases/tag/v1.0.0)
+
 ## Features
 
 - **Authentication:** login, logout, session restoration, secure token storage, and automatic access-token refresh.
