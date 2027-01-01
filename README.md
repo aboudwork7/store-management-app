@@ -1,4 +1,4 @@
-# Store Management Application
+﻿# Store Management Application
 
 A Flutter mobile application for managing products, customers, shopping carts, invoices, favorites, and tasks. The application integrates the DummyJSON REST API with account-scoped local storage and provides an Arabic and English interface.
 
@@ -19,19 +19,19 @@ A Flutter mobile application for managing products, customers, shopping carts, i
 
 | Login | Dashboard | Products |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/login.png" alt="Login screen" width="230" /> | <img src="docs/screenshots/dashboard.png" alt="Dashboard screen" width="230" /> | <img src="docs/screenshots/products.png" alt="Products screen" width="230" /> |
+| <img src="docs/screenshots/login.png.jpg" alt="Login screen" width="230" /> | <img src="docs/screenshots/dashboard.png.jpg" alt="Dashboard screen" width="230" /> | <img src="docs/screenshots/products.png.jpg" alt="Products screen" width="230" /> |
 
 | Users | Favorites | Cart Editor |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/users.png" alt="Users screen" width="230" /> | <img src="docs/screenshots/favorites.png" alt="Favorites screen" width="230" /> | <img src="docs/screenshots/cart_editor.png" alt="Cart editor screen" width="230" /> |
+| <img src="docs/screenshots/users.png.jpg" alt="Users screen" width="230" /> | <img src="docs/screenshots/favorites.png.jpg" alt="Favorites screen" width="230" /> | <img src="docs/screenshots/cart_editor.png.jpg" alt="Cart editor screen" width="230" /> |
 
 | Invoice | Tasks | Settings |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/invoice.png" alt="Invoice details screen" width="230" /> | <img src="docs/screenshots/todos.png" alt="Tasks screen" width="230" /> | <img src="docs/screenshots/settings.png" alt="Settings screen" width="230" /> |
+| <img src="docs/screenshots/invoice.png.jpg" alt="Invoice details screen" width="230" /> | <img src="docs/screenshots/todos.png.jpg" alt="Tasks screen" width="230" /> | <img src="docs/screenshots/settings.png.jpg" alt="Settings screen" width="230" /> |
 
 ### Dark Mode
 
-<img src="docs/screenshots/dark_mode.png" alt="Application in dark mode" width="230" />
+<img src="docs/screenshots/dark_mode.png.jpg" alt="Application in dark mode" width="230" />
 
 ## Technology Stack
 
@@ -56,11 +56,11 @@ The application follows a feature-first structure with separated responsibilitie
 
 ```text
 lib/
-├── app/             # Application setup, dependency providers, routing and themes
-├── core/            # Networking, storage, database, errors and shared constants
-├── features/        # Auth, dashboard, products, users, favorites, carts,
-│                    # invoices, todos and settings
-└── l10n/            # Arabic and English localization
+â”œâ”€â”€ app/             # Application setup, dependency providers, routing and themes
+â”œâ”€â”€ core/            # Networking, storage, database, errors and shared constants
+â”œâ”€â”€ features/        # Auth, dashboard, products, users, favorites, carts,
+â”‚                    # invoices, todos and settings
+â””â”€â”€ l10n/            # Arabic and English localization
 assets/images/       # Application branding and background images
 docs/screenshots/    # Application screenshots for documentation
 test/                # Unit, Cubit, database and widget tests
@@ -163,4 +163,5 @@ Install the APK on an Android device to test the production-mode interface. Veri
 ## Project Status
 
 The Android release build completed successfully during development. The final application was launched on a physical device, and the custom application icon and images were confirmed visible. Static analysis and the automated tests were reported successful during development. The current exact coverage and test counts should be regenerated for a final submission report if required.
+
 
